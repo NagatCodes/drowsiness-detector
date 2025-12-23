@@ -1,0 +1,8 @@
+PROJECT/
+│
+├── app.py           # Streamlit main app
+├── detector.py      # Drowsiness detection logic using MediaPipe
+├── alarm.py         # Alarm sound logic
+├── alarm.wav        # Audio file for alarm
+├── README.md        # Project documentation
+└── requirements.txt # Python dependencies
